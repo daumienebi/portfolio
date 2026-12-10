@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Portfolio de Derick Daumienebi Sakpa — Desarrollador de software apasionado por el desarrollo backend y las aplicaciones móviles.">
+  <title>Derick Daumienebi Sakpa — Desarrollador de Software</title>
+
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/index.css">
+  <script src="./js/index.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#inicio">Saltar al contenido principal</a>
+
+  <!-- Navegación -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Inicio">
+        <span class="brand-mark" aria-hidden="true">DS</span>
+        <span class="brand-name">Derick Sakpa</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#educacion">Educación</a></li>
+          <li><a class="nav-link" href="#aptitudes">Aptitudes</a></li>
+          <li><a class="nav-link" href="#experiencia">Experiencia</a></li>
+          <li><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li><a class="nav-link" href="#idiomas">Idiomas</a></li>
+          <li><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Cambiar tema claro u oscuro"
+          title="Cambiar tema">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+            </path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false"
+          aria-controls="site-nav" aria-label="Abrir menú de navegación">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Presentación -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Derick Daumienebi Sakpa
+          </h1>
+
+          <p class="hero-subtitle">
+            <span class="accent-text">Desarrollador de Software</span>
+          </p>
+
+          <p class="hero-bio">
+            Soy un desarrollador de software apasionado por el desarrollo backend y las aplicaciones móviles.
+            Creativo y comprometido con mi trabajo, mantengo una curiosidad constante que impulsa
+            un fuerte deseo de aprender, aportar valor y seguir creciendo como desarrollador.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contacto">
+              Contactar
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <!-- Sustituye el enlace href por la URL real de tu perfil de LinkedIn -->
+            <a class="btn btn-secondary" href="https://www.linkedin.com/in/tu-usuario" target="_blank"
+              rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z">
+                </path>
+              </svg>
+              LinkedIn
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/daumienebi" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z">
+                </path>
+              </svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Resumen rápido">
+          <div class="hero-card-header">
+            <span class="mono-label">perfil.json</span>
+            <span class="window-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </span>
+          </div>
+          <dl class="quick-facts">
+            <div class="fact-row">
+              <dt>Rol</dt>
+              <dd>Desarrollador de Software</dd>
+            </div>
+            <div class="fact-row">
+              <dt>Formación actual</dt>
+              <dd>Grado en Ing. Informática (UBU)</dd>
+            </div>
+            <div class="fact-row">
+              <dt>Idiomas</dt>
+              <dd>EN (Nativo) · ES (Bilingüe) + 2</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 01 / Educación -->
+    <section class="section section-alt" id="educacion">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">01 / Educación</span>
+          <h2 class="section-title">Formación académica</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-meta">
+                <span class="mono-badge badge-active">2023 — Actualidad</span>
+                <span class="timeline-type">Grado Universitario</span>
+              </div>
+              <h3 class="timeline-title">Grado en Ingeniería Informática</h3>
+              <p class="timeline-org">Universidad de Burgos</p>
+              <p class="card-text">
+                Formación integral en ingeniería del software, algoritmos, estructuras de datos, arquitectura de
+                sistemas y desarrollo de soluciones escalables.
+              </p>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-meta">
+                <span class="mono-badge">2019 — 2022</span>
+                <span class="timeline-type">CFGS</span>
+              </div>
+              <h3 class="timeline-title">Desarrollo de Aplicaciones Multiplataforma (DAM)</h3>
+              <p class="timeline-org">CIFP Rodolfo Ucha Piñeiro</p>
+              <p class="card-text">
+                Ciclo Formativo de Grado Superior enfocado en el desarrollo práctico de aplicaciones de escritorio,
+                móviles, acceso a datos y servicios backend.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 02 / Aptitudes -->
+    <section class="section" id="aptitudes">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">02 / Aptitudes</span>
+          <h2 class="section-title">Tecnologías y herramientas</h2>
+          <p class="section-desc">
+            Mi curiosidad me ha llevado a investigar y trastear con distintas tecnologías y herramientas, adquiriendo
+            soltura en ellas de forma práctica. Este es el ecosistema con el que trabajo habitualmente:
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Frontend / Móvil -->
+          <article class="card skill-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect x="7" y="2" width="10" height="20" rx="2"></rect>
+                <line x1="12" y1="18" x2="12.01" y2="18"></line>
+              </svg>
+            </div>
+            <h3>Frontend / Móvil</h3>
+            <p class="card-text">Desarrollo de interfaces limpias y aplicaciones multiplataforma orientadas a la
+              experiencia de usuario.</p>
+            <ul class="tag-list">
+              <li class="tag">
+                <img class="tag-icon"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" alt=""
+                  width="16" height="16" loading="lazy">
+                <span>Flutter</span>
+              </li>
+              <li class="tag">
+                <img class="tag-icon"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" alt=""
+                  width="16" height="16" loading="lazy">
+                <span>Dart</span>
+              </li>
+              <li class="tag">
+                <img class="tag-icon"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt=""
+                  width="16" height="16" loading="lazy">
+                <span>HTML5</span>
+              </li>
+              <li class="tag">
+                <img class="tag-icon"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt=""
+                  width="16" height="16" loading="lazy">
+                <span>CSS3</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Backend -->
+          <article class="card skill-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="7" rx="2"></rect>
+                <rect x="2" y="14" width="20" height="7" rx="2"></rect>
+                <line x1="6" y1="6.5" x2="6.01" y2="6.5"></line>
+                <line x1="6" y1="17.5" x2="6.01" y2="17.5"></line>
+              </svg>
+            </div>
+            <h3>Backend</h3>
+            <p class="card-text">Construcción de APIs, lógica de negocio y servicios robustos dentro de los ecosistemas
+              .NET y Java.</p>
+            <ul class="tag-list">
+              <li class="tag">
+                <img class="tag-icon"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt=""
+                  width="16" height="16" loading="lazy">
+                <span>C#</span>
+              </li>
+              <li class="tag">
+                <img class="tag-icon"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg"
+                  alt="" width="16" height="16" loading="lazy">
+                <span>.NET</span>
+              </li>
+              <li class="tag">
+                <img class="tag-icon"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt=""
+                  width="16" height="16" loading="lazy">
+                <span>Spring Boot</span>
+              </li>
+              <li class="tag">
+                <img class="tag-icon"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt=""
+                  width="16" height="16" loading="lazy">
+                <span>Java</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Bases de Datos y Cloud -->
+          <article class="card skill-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="8" ry="3"></ellipse>
+                <path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"></path>
+                <path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"></path>
+              </svg>
+            </div>
+            <h3>Bases de Datos y Cloud</h3>
+            <p class="card-text">Diseño, consulta y persistencia de datos tanto en bases relacionales como en
+              plataformas cloud.</p>
+            <ul class="tag-list">
+              <li class="tag">
+                <img class="tag-icon"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg"
+                  alt="" width="16" height="16" loading="lazy">
+                <span>SQL Server</span>
+              </li>
+              <li class="tag">
+                <img class="tag-icon"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt=""
+                  width="16" height="16" loading="lazy">
+                <span>MySQL</span>
+              </li>
+              <li class="tag">
+                <img class="tag-icon"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" alt=""
+                  width="16" height="16" loading="lazy">
+                <span>SQLite</span>
+              </li>
+              <li class="tag">
+                <img class="tag-icon"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" alt=""
+                  width="16" height="16" loading="lazy">
+                <span>Supabase</span>
+              </li>
+              <li class="tag">
+                <img class="tag-icon"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" alt=""
+                  width="16" height="16" loading="lazy">
+                <span>Firebase</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Flujo de Trabajo e IA -->
+          <article class="card skill-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="18" cy="18" r="3"></circle>
+                <circle cx="6" cy="6" r="3"></circle>
+                <path d="M6 21V9a9 9 0 0 0 9 9"></path>
+              </svg>
+            </div>
+            <h3>Flujo de Trabajo e IA</h3>
+            <p class="card-text">Control de versiones colaborativo e integración de herramientas de inteligencia
+              artificial para potenciar la productividad.</p>
+            <ul class="tag-list">
+              <li class="tag">
+                <img class="tag-icon"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="" width="16"
+                  height="16" loading="lazy">
+                <span>Git</span>
+              </li>
+              <li class="tag">
+                <img class="tag-icon tag-icon-invert"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt=""
+                  width="16" height="16" loading="lazy">
+                <span>GitHub</span>
+              </li>
+              <li class="tag">
+                <svg class="tag-icon tag-icon-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z">
+                  </path>
+                </svg>
+                <span>Herramientas de IA</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Experiencia laboral -->
+    <section class="section section-alt" id="experiencia">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">03 / Experiencia</span>
+          <h2 class="section-title">Experiencia laboral</h2>
+        </div>
+
+        <ol class="timeline">
+          <!-- Grupo Tecnológico Artabria -->
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-meta">
+                <span class="mono-badge">Enero 2022 — Noviembre 2022</span>
+                <span class="timeline-type">Becario</span>
+              </div>
+              <h3 class="timeline-title">Desarrollador de Software (Becario)</h3>
+              <p class="timeline-org">Grupo Tecnológico Artabria</p>
+              <ul class="detail-list">
+                <li>Desarrollo con el framework .NET y creación de interfaces de aplicaciones de escritorio utilizando
+                  WPF.</li>
+                <li>Resolución de errores en entornos de desarrollo y producción.</li>
+                <li>Manejo del gestor de bases de datos SQL Server.</li>
+                <li>Creación y modificación de informes mediante Crystal Reports y Microsoft Report Builder.</li>
+                <li>Traducción de gran parte de las interfaces de usuario del español al inglés.</li>
+              </ul>
+            </div>
+          </li>
+
+          <!-- Aula Desafío -->
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-meta">
+                <span class="mono-badge">Noviembre 2022 — Febrero 2023</span>
+                <span class="timeline-type">Docencia</span>
+              </div>
+              <h3 class="timeline-title">Profesor de robótica</h3>
+              <p class="timeline-org">Aula Desafío</p>
+              <p class="card-text">
+                Impartí clases de una actividad de robótica a niños de distintas edades utilizando Scratch y kits de
+                LEGO para realizar montajes programables.
+              </p>
+            </div>
+          </li>
+
+          <!-- Telepizza -->
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-meta">
+                <span class="mono-badge">Marzo 2025 — Junio 2025</span>
+                <span class="mono-badge">Octubre 2025 — Enero 2026</span>
+              </div>
+              <h3 class="timeline-title">Repartidor</h3>
+              <p class="timeline-org">Telepizza</p>
+            </div>
+          </li>
+
+          <!-- Clases Particulares -->
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-meta">
+                <span class="mono-badge badge-active">Diciembre 2024 — Actualidad</span>
+                <span class="timeline-type">Docencia</span>
+              </div>
+              <h3 class="timeline-title">Profesor particular</h3>
+              <p class="timeline-org">Clases Particulares</p>
+              <p class="card-text">
+                Imparto clases particulares de programación a estudiantes de grados superiores e ingenierías (Java y
+                Python).
+              </p>
+            </div>
+          </li>
+
+          <!-- Freelance -->
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-meta">
+                <span class="mono-badge badge-active">2026 — Actualidad</span>
+                <span class="timeline-type">Autónomo / Por proyecto</span>
+              </div>
+              <h3 class="timeline-title">Desarrollador freelance</h3>
+              <p class="timeline-org">Freelance</p>
+              <p class="card-text">
+                Gestión y desarrollo de dos proyectos y soluciones a medida para clientes:
+              </p>
+              <ul class="detail-list">
+                <li>Desarrollo de una página web a medida.</li>
+                <li>Desarrollo de una tienda online con futura integración con un punto de venta físico.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 04 / Proyectos personales -->
+    <section class="section" id="proyectos">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">04 / Proyectos</span>
+          <h2 class="section-title">Proyectos personales</h2>
+          <p class="section-desc">
+            Desarrollo propio enfocado en llevar ideas desde cero hasta producción, además de experimentos y código
+            abierto en evolución constante.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card project-featured reveal">
+            <div class="project-meta">
+              <span class="mono-badge badge-active">Enero 2023</span>
+              <span class="timeline-type">App móvil · Play Store</span>
+            </div>
+
+            <h3 class="project-title">Yo Nunca (App móvil)</h3>
+
+            <p class="card-text">
+              Juego de "Yo Nunca" que integra cientos de preguntas por defecto y permite a los usuarios crear y
+              gestionar sus propias preguntas y categorías.
+            </p>
+
+            <ul class="detail-list">
+              <li>Desarrollo completo de la aplicación móvil con Flutter.</li>
+              <li>Persistencia local de datos con SQLite.</li>
+              <li>Implementación de pruebas unitarias simples.</li>
+              <li>Gestión y publicación en Google Play Console para su lanzamiento en la Play Store.</li>
+            </ul>
+
+            <ul class="tag-list">
+              <li class="tag">
+                <img class="tag-icon"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" alt=""
+                  width="16" height="16" loading="lazy">
+                <span>Flutter</span>
+              </li>
+              <li class="tag">
+                <img class="tag-icon"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" alt=""
+                  width="16" height="16" loading="lazy">
+                <span>Dart</span>
+              </li>
+              <li class="tag">
+                <img class="tag-icon"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" alt=""
+                  width="16" height="16" loading="lazy">
+                <span>SQLite</span>
+              </li>
+              <li class="tag">
+                <span>Google Play Console</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="card project-card project-more reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z">
+                </path>
+              </svg>
+            </div>
+
+            <h3 class="project-title">Más proyectos en GitHub</h3>
+
+            <p class="card-text">
+              Además de proyectos publicados, mantengo varios repositorios en GitHub con prototipos, pruebas técnicas y
+              desarrollos en progreso donde sigo explorando nuevas tecnologías.
+            </p>
+
+            <a class="text-link" href="https://github.com/daumienebi?tab=repositories" target="_blank"
+              rel="noopener noreferrer">
+              Explorar repositorios en GitHub &nearr;
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / Idiomas -->
+    <section class="section section-alt" id="idiomas">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">05 / Idiomas</span>
+          <h2 class="section-title">Comunicación multilingüe</h2>
+          <p class="section-desc">
+            Capacidad para colaborar con naturalidad en equipos internacionales y entornos técnicos en inglés y español.
+          </p>
+        </div>
+
+        <ul class="languages-grid">
+          <li class="card lang-card reveal">
+            <span class="lang-name">Inglés</span>
+            <span class="lang-level">Nativo</span>
+          </li>
+
+          <li class="card lang-card reveal">
+            <span class="lang-name">Español</span>
+            <span class="lang-level">Bilingüe</span>
+          </li>
+
+          <li class="card lang-card reveal">
+            <span class="lang-name">Yoruba</span>
+            <span class="lang-level">Avanzado</span>
+          </li>
+
+          <li class="card lang-card reveal">
+            <span class="lang-name">Gallego</span>
+            <span class="lang-level">Intermedio</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 06 / Contacto -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div class="contact-copy">
+            <span class="section-eyebrow">06 / Contacto</span>
+            <h2 class="section-title">¿Conectamos?</h2>
+            <p class="section-desc">
+              Si quieres hablar sobre desarrollo backend, aplicaciones móviles o posibles colaboraciones, estaré
+              encantado de conversar contigo.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <div class="email-group">
+              <a class="btn btn-primary" href="mailto:ddsakpa@gmail.com">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                ddsakpa@gmail.com
+              </a>
+              <button class="btn btn-secondary" id="copy-email" type="button" data-email="ddsakpa@gmail.com">
+                Copiar correo
+              </button>
+            </div>
+
+            <div class="social-links">
+              <!-- Sustituye el enlace href por la URL real de tu perfil de LinkedIn -->
+              <a class="social-link" href="https://www.linkedin.com/in/tu-usuario" target="_blank"
+                rel="noopener noreferrer">
+                LinkedIn &nearr;
+              </a>
+              <a class="social-link" href="https://github.com/daumienebi" target="_blank" rel="noopener noreferrer">
+                GitHub &nearr;
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> Derick Daumienebi Sakpa. Hecho con HTML, CSS y JavaScript.</p>
+      <a class="back-to-top" href="#top">Volver arriba &uarr;</a>
+    </div>
+  </footer>
+</body>
+
+</html>
