@@ -745,7 +745,8 @@ button {
 }
 
 .contact-copy {
-  max-width: 500px;
+  flex: 1 1 300px;
+  max-width: 440px;
 }
 
 .contact-actions {
@@ -753,12 +754,19 @@ button {
   flex-direction: column;
   align-items: flex-start;
   gap: 1rem;
+  flex-shrink: 0;
 }
 
 .email-group {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 0.7rem;
+}
+
+#copy-email {
+  min-width: 148px;
+  white-space: nowrap;
 }
 
 .social-links {

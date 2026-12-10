@@ -8,10 +8,9 @@
     yearEl.textContent = String(new Date().getFullYear());
   }
 
-  // 2. Tema claro / oscuro con preferencia guardada
+  // 2. Tema claro por defecto (con preferencia guardada si el usuario cambia)
   const themeToggle = document.getElementById("theme-toggle");
   const storedTheme = localStorage.getItem("portfolio-theme");
-  const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
 
   const applyTheme = (theme) => {
     if (theme === "dark") {
@@ -21,7 +20,7 @@
     }
   };
 
-  applyTheme(storedTheme || (prefersDark ? "dark" : "light"));
+  applyTheme(storedTheme || "light");
 
   if (themeToggle) {
     themeToggle.addEventListener("click", () => {
@@ -57,7 +56,44 @@
     });
   }
 
-  // 4. Copiar correo al portapapeles con confirmación visual
+  // 4. Copiar correo al portapapeles con fallback fiable y sin desplazar el layout
+  const copyToClipboard = async (text) => {
+    if (navigator.clipboard && window.isSecureContext) {
+      try {
+        await navigator.clipboard.writeText(text);
+        return true;
+      } catch {
+        // Continúa con el fallback compatible con file:// o navegadores restrictivos
+      }
+    }
+
+    const textarea = document.createElement("textarea");
+    textarea.value = text;
+    textarea.setAttribute("readonly", "");
+    textarea.style.position = "fixed";
+    textarea.style.top = "0";
+    textarea.style.left = "0";
+    textarea.style.width = "1px";
+    textarea.style.height = "1px";
+    textarea.style.opacity = "0";
+    textarea.style.pointerEvents = "none";
+    document.body.appendChild(textarea);
+
+    textarea.focus({ preventScroll: true });
+    textarea.select();
+    textarea.setSelectionRange(0, text.length);
+
+    let copied = false;
+    try {
+      copied = document.execCommand("copy");
+    } catch {
+      copied = false;
+    }
+
+    document.body.removeChild(textarea);
+    return copied;
+  };
+
   const copyBtn = document.getElementById("copy-email");
   if (copyBtn) {
     let resetTimer;
@@ -65,17 +101,13 @@
       const email = copyBtn.getAttribute("data-email");
       if (!email) return;
 
-      try {
-        await navigator.clipboard.writeText(email);
-        copyBtn.textContent = "¡Correo copiado!";
-      } catch {
-        copyBtn.textContent = email;
-      }
+      const copied = await copyToClipboard(email);
+      copyBtn.textContent = copied ? "¡Copiado!" : "Error al copiar";
 
       clearTimeout(resetTimer);
       resetTimer = setTimeout(() => {
         copyBtn.textContent = "Copiar correo";
-      }, 2200);
+      }, 2000);
     });
   }
 
